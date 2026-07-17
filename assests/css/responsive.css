@@ -1,0 +1,85 @@
+@media (max-width: 768px) {
+    #nav{
+        padding: 20px 10px !important;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+    section{
+        margin: 10px;
+    }
+   nav ul a {
+    padding: 5px 0px !important;
+    position: relative;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+color: #353535;
+} 
+  .offcanvas-start{
+        max-width: 80%; 
+    }
+    #nav  .navbar-toggler{
+        font-size: 35px;
+        padding: 0;
+        margin: 0;
+        border: 0;
+        background: transparent;
+    }
+    #hero .content span {
+        display: inline-block;
+padding-top: 20px;
+font-size: 18px;
+text-align: center;
+margin-left: 70px;
+    }
+    #hero .content h1 {
+font-size: 48px;
+text-align: center;
+}
+#hero .content p{   
+font-size:14px;
+text-align: center;
+opacity: 0.8;
+}
+#hero .content .hero-btn a{
+font-size: 12px;
+}    
+#hero .content .hero-btn .btn-1{
+    padding: 18px 28px;   
+}
+#hero .content .hero-btn .btn-2{
+    padding: 16px 22px;   
+}
+
+#hero .social-icon{
+    justify-content: center;
+    align-items: center;
+}
+#hero .icon ul{
+    gap:10px;
+}
+#about{
+    margin: 0;
+}
+
+#about .image{
+    transform: scaleX(-1);
+    padding-right: 100px;
+    padding-top: 0px;
+}
+#about .content p{  
+font-size: 30px;
+}
+#about .content h5{
+font-size: 16px;
+}
+#about .content a{
+font-size: 12px;
+ flex-direction: column;
+}
+#about .circle img{
+    width: 90%;
+}
+
+
+}
